@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Virtual Environment (AI_Model)
+AI_Model/env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (large binary files)
+*.h5
+*.weights.h5
+*.tflite
+*.pkl
+*.ckpt
+*.pb
+
+# Keep structure but ignore large model files
+# Uncomment if you want to track model files
+# !ml/models/
+# !AI_Model/model.h5
+
+# Data files (often large)
+*.csv
+*.json
+# Keep label_map.json if it's small configuration
+!ml/models/label_map.json
+
+# Logs
+*.log
+logs/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Compiled files
+*.o
+*.obj
+*.exe
+
+# Arduino build files
+*.hex
+*.elf
+*.bin
+
+# Documentation build
+docs/_build/
+
+# Temporary files
+*.tmp
+*.temp
+
