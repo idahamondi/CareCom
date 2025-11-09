@@ -37,11 +37,8 @@ The firmware directory contains Arduino/ESP32 code for gesture recognition and c
 - Arduino IDE / PlatformIO
 - ESP32 development board
 
-## License
 
-[Add your license here]
+## Author
 
-## Contributors
-
-[Add contributors here]
+Idah Amondi Omondi
 
